@@ -1,0 +1,16 @@
+{"timestamp":"2025-08-24T14:13:09.998422","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:13:42.201975","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:14:14.685758","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:14:47.148466","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:15:19.823786","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:15:52.837409","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:16:26.206495","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:16:58.960922","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:17:18.426420","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:17:50.278052","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:18:22.525899","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:18:55.487099","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:19:28.723791","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:20:02.035009","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:20:33.464499","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:21:07.000410","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}

@@ -1,0 +1,4 @@
+{"timestamp":"2025-08-24T14:18:19.023127","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-24T14:18:19.026772","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/postgress_sql_operator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:18:19.427324","level":"error","event":"DAG not found during start up","dag_id":"dag_with_postgres_operator_v03","bundle":"BundleInfo(name='dags-folder', version=None)","path":"postgress_sql_operator.py","logger":"task"}
+{"timestamp":"2025-08-24T14:18:24.558206Z","level":"warning","event":"Process exited abnormally","exit_code":1,"logger":"task"}

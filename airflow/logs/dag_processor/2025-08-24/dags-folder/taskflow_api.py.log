@@ -1,0 +1,15 @@
+{"timestamp":"2025-08-24T14:13:10.346915","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:13:42.977671","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:14:15.267417","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:14:48.292783","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:15:21.886752","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:15:54.553815","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:16:27.248555","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:17:00.033362","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:17:33.559930","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:18:05.998304","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:18:38.470353","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:19:10.121424","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:19:42.710929","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:20:15.046093","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:20:46.550697","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/taskflow_api.py","logger":"airflow.models.dagbag.DagBag"}

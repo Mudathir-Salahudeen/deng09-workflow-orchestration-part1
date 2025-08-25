@@ -1,0 +1,15 @@
+{"timestamp":"2025-08-24T14:12:57.715291","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:13:39.601005","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:14:12.101285","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:14:44.630429","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:15:17.641756","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:15:50.200102","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:16:23.387066","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:16:54.978030","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:17:27.150916","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:17:58.964457","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:18:30.769509","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:19:03.738749","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:19:35.013990","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:20:07.714097","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-24T14:20:40.341694","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/first_dag.py","logger":"airflow.models.dagbag.DagBag"}
